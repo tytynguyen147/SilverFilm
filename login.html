@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register | SilverFilm</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="pic/download.png" alt="icon" class="logo-icon">
+            <span class="logo-text">SilverFilm</span>
+        </a>
+    </header>
+
+    <div class="login-box" id="loginBox">
+        <form id="loginForm" class="login-form">
+            <h2>Welcome back!</h2>
+            <p>Ready to watch movies?</p>
+            <label>Email or Phone Number <b>*</b></label>
+            <input type="text" id="loginUser" required>
+            <label>Password <b>*</b></label>
+            <input type="password" id="loginPass" required>
+            <button type="submit">Log In</button>
+            <p class="register">Don't have an account yet? <a href="javascript:void(0)" onclick="toggleForm()">Register</a></p>
+        </form>
+    </div>
+
+    <div class="register-box hidden" id="registerBox">
+        <form id="registerForm" class="register-form">
+            <h2>Create an account</h2>
+            <label>Email <b>*</b></label>
+            <input type="email" id="regEmail" required>
+            <label>Display Name</label>
+            <input type="text" id="DisplayName" required>
+            <label>UserName <b>*</b></label>
+            <input type="text" id="UserName" required>
+            <label>Password <b>*</b></label>
+            <input type="password" id="regPass" required>
+
+            <label>Date of Birth <b>*</b></label>
+            <div class="dob-wrapper">
+                <select id="birth-year" required><option value="" disabled selected>Year</option></select>
+                <select id="birth-month" required><option value="" disabled selected>Month</option></select>
+                <select id="birth-day" required><option value="" disabled selected>Day</option></select>
+            </div>
+
+            <button type="submit">Create Account</button>
+            <p class="Login">Already have an account? <a href="javascript:void(0)" onclick="toggleForm()">Log in</a></p>
+        </form>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>

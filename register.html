@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo"><img src="pic/download.png" alt="icon" class="logo-icon"><span class="logo-text">SilverFilm</span> </a>
+    </header>
+    <div class="register-box">
+        <form id="registerForm" class="register-form">
+            <h2>Create an account</h2>
+            <label>Email <b> *</b></label>
+            <input type="text" id="regEmail" required>
+            <label>Display Name</label>
+            <input type="text" id="DisplayName" required>
+            <label>UserName <b> *</b></label>
+            <input type="text" id="UserName" required>
+            <label>Password <b> *</b></label>
+            <input type="password" id="regPass" required>
+            <label>Date of Birth <b>*</b></label>
+            <div class="dob-wrapper">
+                <div class="dob-wrapper">
+                    <select id="birth-year" required><option value="">Year</option></select>
+                    <select id="birth-month" required><option value="">Month</option></select>
+                    <select id="birth-day" required><option value="">Dayr</option></select>
+                </div>
+            </div>
+            <button type="submit" class="btn-main">Create Account</button>
+            <p class="Login">Already have an account? <a href="login.html"> Log in</a></p>
+        </form>
+    </div>
+</body>
+<script src="register.js"></script>
+
+</html>
